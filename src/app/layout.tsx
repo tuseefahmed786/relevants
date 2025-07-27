@@ -1,4 +1,4 @@
-import style from "../styles/globals.scss";
+import style from "@styles/Globals.scss";
 export default function RootLayout({
   children,
 }: Readonly<{
