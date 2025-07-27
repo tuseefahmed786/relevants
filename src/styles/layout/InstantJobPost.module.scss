@@ -1,0 +1,21 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #2F2F37;
+    }
+
+    p {
+        font-size: 1rem;
+        color: #555;
+    }
+}

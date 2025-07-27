@@ -1,0 +1,40 @@
+@use '../base/variables' as *;
+
+.button {
+  padding: 0.6rem 1.4rem;
+  font-weight: 500;
+  font-size: 1rem;
+  border: 1.5px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.solid.primary {
+  background-color: $primary;
+  color: white;
+  border-color: $primary;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.outline.primary {
+  background-color: transparent;
+  color: $primary;
+  border-color: $primary;
+}
+
+
+.radius-sm {
+  border-radius: 4px;
+}
+.radius-md {
+  border-radius: 8px;
+}
+.radius-lg {
+  border-radius: 12px;
+}
+.radius-full {
+  border-radius: 9999px;
+}

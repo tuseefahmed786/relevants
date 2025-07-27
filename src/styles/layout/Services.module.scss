@@ -1,0 +1,45 @@
+.main {
+    padding: 2rem 0;
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px;
+
+        .cards {
+            display: flex;
+            gap: 10px;
+            position: relative;
+        }
+    }
+
+    .buttonContainer {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 2rem;
+
+        p {
+            font-size: 1.2rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+    }
+
+    .textContainer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 5rem;
+
+        h1 {
+            max-width: 600px;
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 0rem;
+        }
+    }
+}
