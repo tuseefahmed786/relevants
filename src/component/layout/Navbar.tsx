@@ -1,11 +1,12 @@
 import styles from '@styles/layout/Navbar.module.scss';
 import { Button } from '../ui/Button';
+import Image from 'next/image';
 
 export default function Navbar() {
   return (
     <nav className={`${styles.navbar} ${styles.main}`}>
       <div className={`${styles.logo} ${styles.center}`}>
-        <img src="/Images/logo.png" alt="Logo" />
+        <Image src="/Images/logo.png" alt="Logo" />
       </div>
       <div className={styles.links}>
         <a href="#">Relevants в цифрах</a>
