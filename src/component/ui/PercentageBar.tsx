@@ -14,20 +14,19 @@ export const PercentageBar: React.FC<Props> = ({
 }) => {
   return (
     <>
-    <div className={styles.percentageBarContainer}>
-     <div
-      className={styles.percentageBar}
-      style={{ backgroundColor: lightColor }}
-    >
-      <div
-        className={styles.indicator}
-        style={{ width: `${percent}%`, backgroundColor: darkColor }}
-      />
-      <span className={styles.text}>{text}</span>
-    </div>
-      <span>{percent}%</span>
-     </div>
+      <div className={styles.percentageBarContainer}>
+        <div
+          className={styles.percentageBar}
+          style={{ backgroundColor: lightColor }}
+        >
+          <div
+            className={styles.indicator}
+            style={{ width: `${percent}%`, backgroundColor: darkColor }}
+          />
+          <span className={styles.text}>{text}</span>
+        </div>
+        <span>{percent}%</span>
+      </div>
     </>
   );
 };
-

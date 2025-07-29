@@ -1,12 +1,12 @@
-import styles from '@styles/components/Button.module.scss'
+import styles from '@styles/components/Button.module.scss';
 
 type ButtonProps = {
-  text: string
-  variant?: 'solid' | 'outline'
-  color?: 'primary' | 'secondary'
-  borderRadius?: 'sm' | 'md' | 'lg' | 'full'
-  onClick?: () => void
-}
+  text: string;
+  variant?: 'solid' | 'outline';
+  color?: 'primary' | 'secondary';
+  borderRadius?: 'sm' | 'md' | 'lg' | 'full';
+  onClick?: () => void;
+};
 
 export const Button = ({
   text,
@@ -14,17 +14,17 @@ export const Button = ({
   color = 'primary',
   borderRadius = 'full',
   onClick,
-}: ButtonProps)=> {
+}: ButtonProps) => {
   const className = [
     styles.button,
     styles[variant || 'solid'],
     styles[color || 'primary'],
-    styles[`radius-${borderRadius || 'md'}`]
-  ].join(' ')
+    styles[`radius-${borderRadius || 'md'}`],
+  ].join(' ');
 
   return (
     <button onClick={onClick} className={className}>
       {text}
     </button>
-  )
-}
+  );
+};

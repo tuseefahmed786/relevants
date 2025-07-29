@@ -1,0 +1,65 @@
+@use '../base/variables' as *;
+
+.main {
+  padding: 40px 2rem;
+  .banner {
+    background-color: $primary-light;
+    border-radius: 24px;
+    padding: 40px 24px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 12px;
+    }
+
+    .content {
+      max-width: 720px;
+      width: 100%;
+    }
+
+    p {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 24px;
+    }
+
+    .searchBox {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .input {
+      flex: 1;
+      min-width: 240px;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 9999px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .button {
+      padding: 14px 28px;
+      background-color: #2d8cff;
+      color: white;
+      border: none;
+      border-radius: 9999px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+
+      &:hover {
+        background-color: #1a6fd3;
+      }
+    }
+  }
+}

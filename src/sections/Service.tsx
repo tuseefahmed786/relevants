@@ -32,31 +32,37 @@ const data = [
     bgColor: '#e3f3ff',
     rotation: '10deg',
   },
-]
+];
 
 export const Service = () => {
   return (
     <>
-     <div className={styles.main}> 
-       <div className={styles.textContainer}>
-        <h1>Мы помогаем собирать команды по всему миру</h1>
-        <p>С Relevants вы быстрее запускаете проекты — за счёт точного AI-подбора фрилансеров и сотрудников под ваши задачи</p>
-        <p>Поиск — как в TikTok: листаете подборку анкет и выбираете тех, кто вам подходит. При взаимном мэтче контакты приходят в Telegram — быстро, удобно, без лишних действий</p>
-      </div>
+      <div className={styles.main}>
+        <div className={styles.textContainer}>
+          <h1>Мы помогаем собирать команды по всему миру</h1>
+          <p>
+            С Relevants вы быстрее запускаете проекты — за счёт точного
+            AI-подбора фрилансеров и сотрудников под ваши задачи
+          </p>
+          <p>
+            Поиск — как в TikTok: листаете подборку анкет и выбираете тех,
+            кто вам подходит. При взаимном мэтче контакты приходят в Telegram —
+            быстро, удобно, без лишних действий
+          </p>
+        </div>
 
-      <div className={styles.container}>
-        <div className={styles.cards}>
-          {data.map((item, idx) => (
-            <Card key={idx} {...item} />
-          ))}
+        <div className={styles.container}>
+          <div className={styles.cards}>
+            {data.map((item, idx) => (
+              <Card key={idx} {...item} />
+            ))}
+          </div>
+        </div>
+        <div className={styles.buttonContainer}>
+          <p>Расскажите, что вы ищете</p>
+          <Button text="Подобрать исполнителя → 30 секунд" variant="solid" />
         </div>
       </div>
-      <div className={styles.buttonContainer}>
-          <p>Расскажите, что вы ищете</p>
-          <Button text='Подобрать исполнителя → 30 секунд' variant='solid' />
-      </div>
-     </div>
     </>
-
-  )
-}
+  );
+};

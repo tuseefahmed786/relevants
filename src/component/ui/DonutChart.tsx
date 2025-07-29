@@ -18,8 +18,7 @@ const DonutChart: React.FC<DonutChartProps> = ({ title, imageUrl, data }) => {
       <h3>{title}</h3>
       <div className={styles.chartContainer}>
         <div className={styles.chartImage}>
-        <img src={imageUrl} alt="Donut chart" />
-
+          <img src={imageUrl} alt="Donut chart" />
         </div>
         <ul className={styles.legend}>
           {data.map((item, i) => (

@@ -1,4 +1,4 @@
-import style from "@styles/Globals.scss";
+import style from '@styles/Globals.scss';
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -6,9 +6,7 @@ export default function RootLayout({
 }>) {
   return (
     <html>
-      <body className={style.body}>
-        {children}
-      </body>
+      <body className={style.body}>{children}</body>
     </html>
   );
 }
