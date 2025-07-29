@@ -30,7 +30,7 @@ export const ImageCard = ({
       className={`${styles.imageCard} ${radiusClass}`}
       style={{ width, height }}
     >
-        <Image src={src} alt={alt} />
+      <Image src={src} alt={alt} />
     </div>
   );
 };

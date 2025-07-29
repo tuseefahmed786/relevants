@@ -26,7 +26,7 @@ export default function ThreeStepCard({ steps }: ThreeStepCardProps) {
               className={styles.image}
               src={item.image}
               alt={`step-${index + 1}`}
-              />
+            />
           </div>
         </div>
       ))}
