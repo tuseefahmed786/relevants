@@ -1,4 +1,5 @@
 import styles from '@styles/components/ThreeStepCard.module.scss';
+import Image from 'next/image';
 
 type Step = {
   step: string;
@@ -21,11 +22,11 @@ export default function ThreeStepCard({ steps }: ThreeStepCardProps) {
           <div className={styles.card}>
             <h3 className={styles.title}>{item.title}</h3>
             <p className={styles.description}>{item.description}</p>
-            <img
+            <Image
               className={styles.image}
               src={item.image}
               alt={`step-${index + 1}`}
-            />
+              />
           </div>
         </div>
       ))}
