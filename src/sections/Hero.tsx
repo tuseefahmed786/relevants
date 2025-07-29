@@ -1,6 +1,7 @@
 import { Button } from '@/component/ui/Button';
 import style from '@/styles/layout/Hero.module.scss';
 import Navbar from '@/component/layout/Navbar';
+import Image from 'next/image';
 
 export const Hero = () => {
   return (
@@ -15,7 +16,7 @@ export const Hero = () => {
                   Relevants — получайте доступ к специалистам{' '}
                   <span className={style.relativeBg}>
                     мгновенно
-                    <img src="/Images/bg-lines.svg" alt="" />
+                    <Image src="/Images/bg-lines.svg" alt="bg lines" />
                   </span>
                 </h1>
 
@@ -31,7 +32,7 @@ export const Hero = () => {
             </div>
 
             <div className={style.imageContainer}>
-              <img
+              <Image
                 src="/Images/hero-image.png"
                 alt="Hero Image"
                 className="hero-image"

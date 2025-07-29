@@ -1,5 +1,6 @@
 import DonutChart from '@/component/ui/DonutChart';
 import Style from '@styles/layout/Chart.module.scss';
+import Image from 'next/image';
 export const Chart = () => {
   return (
     <>
@@ -18,7 +19,7 @@ export const Chart = () => {
           </div>
 
           <div className={Style.arrowContainer}>
-            <img src="/Images/arrow.png" alt="arrow image" />
+            <Image src="/Images/arrow.png" alt="arrow image" />
           </div>
         </div>
         <DonutChart

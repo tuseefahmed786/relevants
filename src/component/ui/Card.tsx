@@ -1,4 +1,5 @@
 import styles from '@styles/components/Card.module.scss';
+import Image from 'next/image';
 
 type CardProps = {
   name: string;
@@ -21,7 +22,7 @@ export default function Card({ name, image, bgColor, rotation }: CardProps) {
           backgroundColor: bgColor,
         }}
       >
-        <img src={image} alt={name} className={styles.image} />
+        <Image src={image} alt={name} className={styles.image} />
       </div>
       <div>
         <p>{name}</p>

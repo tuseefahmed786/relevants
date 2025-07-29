@@ -1,4 +1,5 @@
 import styles from '@styles/components/ImageCard.module.scss';
+import Image from 'next/image';
 
 type ImageCardProps = {
   src: string;
@@ -29,7 +30,7 @@ export const ImageCard = ({
       className={`${styles.imageCard} ${radiusClass}`}
       style={{ width, height }}
     >
-      <img src={src} alt={alt} />
+      <Image src={src} alt={alt} />
     </div>
   );
 };

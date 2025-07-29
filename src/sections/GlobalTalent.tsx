@@ -1,4 +1,5 @@
 import styles from '@styles/layout/GlobalTalent.module.scss';
+import Image from 'next/image';
 
 export const GlobalTalent: React.FC = () => {
   return (
@@ -17,7 +18,7 @@ export const GlobalTalent: React.FC = () => {
           </p>
         </div>
         <div className={styles.imageContent}>
-          <img src="/Images/talent.png" alt="Global Talent Illustration" />
+          <Image src="/Images/talent.png" alt="Global Talent Illustration" />
         </div>
       </section>
 

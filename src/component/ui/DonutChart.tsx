@@ -1,4 +1,5 @@
 import styles from '@styles/components/DonutChart.module.scss';
+import Image from 'next/image';
 
 type ChartData = {
   label: string;
@@ -18,7 +19,7 @@ const DonutChart: React.FC<DonutChartProps> = ({ title, imageUrl, data }) => {
       <h3>{title}</h3>
       <div className={styles.chartContainer}>
         <div className={styles.chartImage}>
-          <img src={imageUrl} alt="Donut chart" />
+          <Image src={imageUrl} alt="Donut chart" />
         </div>
         <ul className={styles.legend}>
           {data.map((item, i) => (
